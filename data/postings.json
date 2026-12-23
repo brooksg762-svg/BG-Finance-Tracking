@@ -1,9 +1,129 @@
 {
-  "lastUpdated": "2026-12-22T17:48:11.302Z",
+  "lastUpdated": "2026-12-23T17:41:05.827Z",
   "targetYear": "2027",
-  "count": 392,
+  "count": 402,
   "adzunaStatus": "ok",
   "postings": [
+    {
+      "company": "Robinhood",
+      "title": "Security Risk Management Intern (Summer 2027)",
+      "location": "Menlo Park, CA",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970",
+      "source": "Greenhouse",
+      "datePosted": "2026-12-22T17:21:03-05:00",
+      "dateFound": "2026-12-23T17:41:05.827Z",
+      "lastSeen": "2026-12-23T17:41:05.827Z"
+    },
+    {
+      "company": "Waters",
+      "title": "Financial Planning and Analysis Intern",
+      "location": "Milford, Worcester County",
+      "url": "https://www.adzuna.com/details/5895262128?utm_medium=api&utm_source=3411d734",
+      "source": "Adzuna",
+      "datePosted": "2026-09-23T10:50:54Z",
+      "dateFound": "2026-12-23T17:41:05.827Z",
+      "lastSeen": "2026-12-23T17:41:05.827Z"
+    },
+    {
+      "company": "Waters",
+      "title": "Investor Relations & Treasury Intern",
+      "location": "Milford, Worcester County",
+      "url": "https://www.adzuna.com/details/5982715723?utm_medium=api&utm_source=3411d734",
+      "source": "Adzuna",
+      "datePosted": "2026-11-29T11:25:46Z",
+      "dateFound": "2026-12-23T17:41:05.827Z",
+      "lastSeen": "2026-12-23T17:41:05.827Z"
+    },
+    {
+      "company": "iCapital",
+      "title": "Fund Origination - Summer 2027 Intern",
+      "location": "New York, US",
+      "url": "https://www.adzuna.com/details/5972560164?utm_medium=api&utm_source=3411d734",
+      "source": "Adzuna",
+      "datePosted": "2026-11-20T01:18:49Z",
+      "dateFound": "2026-12-23T17:41:05.827Z",
+      "lastSeen": "2026-12-23T17:41:05.827Z"
+    },
+    {
+      "company": "W J Deutsch & Sons",
+      "title": "Finance Intern",
+      "location": "US",
+      "url": "https://www.adzuna.com/details/5989099930?utm_medium=api&utm_source=3411d734",
+      "source": "Adzuna",
+      "datePosted": "2026-12-04T01:05:53Z",
+      "dateFound": "2026-12-23T17:41:05.827Z",
+      "lastSeen": "2026-12-23T17:41:05.827Z"
+    },
+    {
+      "company": "Beal Service Corporation",
+      "title": "Investment Analyst - Summer 2027 Internship",
+      "location": "Plano, Collin County",
+      "url": "https://www.adzuna.com/land/ad/6011348198?se=zCMsA_j-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=148512F05A65091C25E984D3F8FEC52CA8F5A37C",
+      "source": "Adzuna",
+      "datePosted": "2026-12-19T11:08:30Z",
+      "dateFound": "2026-12-23T17:41:05.827Z",
+      "lastSeen": "2026-12-23T17:41:05.827Z"
+    },
+    {
+      "company": "HR&A Advisors",
+      "title": "2027 Summer Analyst Internship, Tech & Society",
+      "location": "New York City, New York",
+      "url": "https://www.adzuna.com/land/ad/6018556193?se=zCMsA_j-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=DCA9155FCF7B53D1F70707B5BDC498122255B185",
+      "source": "Adzuna",
+      "datePosted": "2026-12-23T11:41:00Z",
+      "dateFound": "2026-12-23T17:41:05.827Z",
+      "lastSeen": "2026-12-23T17:41:05.827Z"
+    },
+    {
+      "company": "Fanatics Collectibles",
+      "title": "Summer 2027 Internship - Strategic Finance Intern",
+      "location": "Los Angeles, Los Angeles County",
+      "url": "https://www.adzuna.com/details/5969062488?utm_medium=api&utm_source=3411d734",
+      "source": "Adzuna",
+      "datePosted": "2026-11-17T08:35:21Z",
+      "dateFound": "2026-12-23T17:41:05.827Z",
+      "lastSeen": "2026-12-23T17:41:05.827Z"
+    },
+    {
+      "company": "Wintrust",
+      "title": "Wintrust 2027 Summer Internship: Finance/Accounting",
+      "location": "Rosemont, Cook County",
+      "url": "https://www.adzuna.com/details/5923354139?utm_medium=api&utm_source=3411d734",
+      "source": "Adzuna",
+      "datePosted": "2026-10-11T09:50:03Z",
+      "dateFound": "2026-12-23T17:41:05.827Z",
+      "lastSeen": "2026-12-23T17:41:05.827Z"
+    },
+    {
+      "company": "Mars",
+      "title": "Summer 2027 Mars Petcare Finance Internship",
+      "location": "Franklin, Williamson County",
+      "url": "https://www.adzuna.com/details/6010725221?utm_medium=api&utm_source=3411d734",
+      "source": "Adzuna",
+      "datePosted": "2026-12-19T01:41:12Z",
+      "dateFound": "2026-12-23T17:41:05.827Z",
+      "lastSeen": "2026-12-23T17:41:05.827Z"
+    },
+    {
+      "company": "Rosendin",
+      "title": "2027 Summer Internship - Finance (San Jose, California)",
+      "location": "US",
+      "url": "https://www.adzuna.com/details/5966522859?utm_medium=api&utm_source=3411d734",
+      "source": "Adzuna",
+      "datePosted": "2026-11-15T00:04:26Z",
+      "dateFound": "2026-12-23T17:41:05.827Z",
+      "lastSeen": "2026-12-23T17:41:05.827Z"
+    },
+    {
+      "company": "BioMed Realty",
+      "title": "Internship - Finance, General, San Diego (Summer 2027)",
+      "location": "San Diego, San Diego County",
+      "url": "https://www.adzuna.com/details/5995733933?utm_medium=api&utm_source=3411d734",
+      "source": "Adzuna",
+      "datePosted": "2026-12-09T03:07:42Z",
+      "dateFound": "2026-12-23T17:41:05.827Z",
+      "lastSeen": "2026-12-23T17:41:05.827Z"
+    },
     {
       "company": "Willis Johnson Wealth",
       "title": "Wealth Management Internship: Summer 2027",
@@ -12,7 +132,7 @@
       "source": "Adzuna",
       "datePosted": "2026-12-21T03:16:32Z",
       "dateFound": "2026-12-22T17:48:11.302Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "HR&A Advisors",
@@ -32,17 +152,17 @@
       "source": "Adzuna",
       "datePosted": "2026-12-20T05:23:28Z",
       "dateFound": "2026-12-20T15:55:12.914Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Faropoint",
       "title": "Fund Finance Internship - Summer 2027",
       "location": "Hoboken, Hudson County",
-      "url": "https://www.adzuna.com/land/ad/6012223987?se=ZMW11i_-8RGyMagwGNGV9w&utm_medium=api&utm_source=3411d734&v=8DA943348EB61812BBA6CF0408B594B8A46A2970",
+      "url": "https://www.adzuna.com/land/ad/6012223987?se=0NQlBPj-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=8DA943348EB61812BBA6CF0408B594B8A46A2970",
       "source": "Adzuna",
       "datePosted": "2026-12-20T05:44:51Z",
       "dateFound": "2026-12-20T15:55:12.914Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Learfield",
@@ -52,7 +172,7 @@
       "source": "Adzuna",
       "datePosted": "2026-12-19T08:12:51Z",
       "dateFound": "2026-12-20T15:55:12.914Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "BEAL NEVADA SERVICE CORPORATION",
@@ -62,7 +182,7 @@
       "source": "Adzuna",
       "datePosted": "2026-12-20T00:46:56Z",
       "dateFound": "2026-12-20T15:55:12.914Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Obra Capital",
@@ -72,17 +192,17 @@
       "source": "Adzuna",
       "datePosted": "2026-12-19T09:22:43Z",
       "dateFound": "2026-12-20T15:55:12.914Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Highmark Health",
       "title": "Summer 2027 Technical Analyst enGen Undergraduate Intern",
       "location": "Trenton, Mercer County",
-      "url": "https://www.adzuna.com/land/ad/5957106093?se=dKbu1C_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=FE4B30925FA252A179CE048CBE3B22423DC0F066",
+      "url": "https://www.adzuna.com/land/ad/5957106093?se=zCMsA_j-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=FE4B30925FA252A179CE048CBE3B22423DC0F066",
       "source": "Adzuna",
       "datePosted": "2026-11-07T09:21:46Z",
       "dateFound": "2026-12-19T15:39:43.170Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Highmark Health",
@@ -132,7 +252,7 @@
       "source": "Adzuna",
       "datePosted": "2026-12-17T23:11:01Z",
       "dateFound": "2026-12-18T16:34:12.999Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Albers Aerospace",
@@ -142,7 +262,7 @@
       "source": "Adzuna",
       "datePosted": "2026-12-16T23:27:54Z",
       "dateFound": "2026-12-18T16:34:12.999Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Hybron Inc",
@@ -152,7 +272,7 @@
       "source": "Adzuna",
       "datePosted": "2026-12-17T23:21:48Z",
       "dateFound": "2026-12-18T16:34:12.999Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Centric Brands",
@@ -162,17 +282,17 @@
       "source": "Adzuna",
       "datePosted": "2026-12-16T11:26:03Z",
       "dateFound": "2026-12-18T16:34:12.999Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Lucid Motors",
       "title": "Intern, IT Strategy Analyst, Summer 2027",
       "location": "Newark, Essex County",
-      "url": "https://www.adzuna.com/land/ad/6009660469?se=dKbu1C_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=CC106FAF095E689D3FB198E2775C18E61E14BE59",
+      "url": "https://www.adzuna.com/land/ad/6009660469?se=zCMsA_j-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=CC106FAF095E689D3FB198E2775C18E61E14BE59",
       "source": "Adzuna",
       "datePosted": "2026-12-18T08:01:48Z",
       "dateFound": "2026-12-18T16:34:12.999Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Cerity Partners",
@@ -182,7 +302,7 @@
       "source": "Adzuna",
       "datePosted": "2026-12-16T06:44:08Z",
       "dateFound": "2026-12-16T20:07:00.508Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Albers Aerospace",
@@ -202,7 +322,7 @@
       "source": "Adzuna",
       "datePosted": "2026-12-16T08:04:49Z",
       "dateFound": "2026-12-16T20:07:00.508Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Markel",
@@ -212,7 +332,7 @@
       "source": "Adzuna",
       "datePosted": "2026-12-16T07:27:38Z",
       "dateFound": "2026-12-16T20:07:00.508Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Piper Sandler",
@@ -222,7 +342,7 @@
       "source": "Adzuna",
       "datePosted": "2026-10-17T03:13:31Z",
       "dateFound": "2026-12-15T08:09:50.497Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "HR&A Advisors",
@@ -242,7 +362,7 @@
       "source": "Adzuna",
       "datePosted": "2026-10-01T00:49:27Z",
       "dateFound": "2026-12-15T08:09:50.497Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "WithumSmith+Brown PC",
@@ -262,7 +382,7 @@
       "source": "Adzuna",
       "datePosted": "2026-12-13T06:55:45Z",
       "dateFound": "2026-12-14T02:17:01.020Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "WVU Medicine",
@@ -272,7 +392,7 @@
       "source": "Adzuna",
       "datePosted": "2026-12-13T01:12:48Z",
       "dateFound": "2026-12-14T02:17:01.020Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "HNTB Corporation",
@@ -302,47 +422,47 @@
       "source": "Adzuna",
       "datePosted": "2026-10-17T09:13:34Z",
       "dateFound": "2026-12-14T02:17:01.020Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Burlington",
       "title": "Merchandise Planning Analyst Intern - Summer 2027",
       "location": "Burlington City, Burlington County",
-      "url": "https://www.adzuna.com/land/ad/5954237710?se=dKbu1C_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=26B1669FC3ECB966C6AD792152C83AE7E746C720",
+      "url": "https://www.adzuna.com/land/ad/5954237710?se=zCMsA_j-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=26B1669FC3ECB966C6AD792152C83AE7E746C720",
       "source": "Adzuna",
       "datePosted": "2026-11-05T08:02:28Z",
       "dateFound": "2026-12-14T02:17:01.020Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Burlington",
       "title": "Construction Operations Analyst Intern - Summer 2027",
       "location": "Burlington City, Burlington County",
-      "url": "https://www.adzuna.com/land/ad/5878305945?se=dKbu1C_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=41E03F876DAE5283A413AC114D8E3891868F28A8",
+      "url": "https://www.adzuna.com/land/ad/5878305945?se=zCMsA_j-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=41E03F876DAE5283A413AC114D8E3891868F28A8",
       "source": "Adzuna",
       "datePosted": "2026-09-10T06:48:46Z",
       "dateFound": "2026-12-14T02:17:01.020Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Quality Technology Services, LLC",
       "title": "Summer 2027 Internship: Analyst, Strategy & Operations",
       "location": "Fayetteville, Fayette County",
-      "url": "https://www.adzuna.com/land/ad/5963199731?se=dKbu1C_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=F0FD337696E9B51F26FBF4D328582CADC43B58B6",
+      "url": "https://www.adzuna.com/land/ad/5963199731?se=zCMsA_j-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=F0FD337696E9B51F26FBF4D328582CADC43B58B6",
       "source": "Adzuna",
       "datePosted": "2026-11-12T08:41:16Z",
       "dateFound": "2026-12-14T02:17:01.020Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "WSP USA",
       "title": "Transportation Data Analyst Intern - Summer 2027",
       "location": "International, King County",
-      "url": "https://www.adzuna.com/land/ad/5941424581?se=dKbu1C_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=8FC4B88B9D844664E63B085075A80F1CD8C0EC00",
+      "url": "https://www.adzuna.com/land/ad/5941424581?se=zCMsA_j-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=8FC4B88B9D844664E63B085075A80F1CD8C0EC00",
       "source": "Adzuna",
       "datePosted": "2026-10-25T07:36:53Z",
       "dateFound": "2026-12-14T02:17:01.020Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "BMO Financial Group",
@@ -352,7 +472,7 @@
       "source": "Adzuna",
       "datePosted": "2026-12-02T08:55:53Z",
       "dateFound": "2026-12-14T02:17:01.020Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "BMO Financial Group",
@@ -362,7 +482,7 @@
       "source": "Adzuna",
       "datePosted": "2026-12-02T08:55:53Z",
       "dateFound": "2026-12-14T02:17:01.020Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Bank of Montreal",
@@ -372,7 +492,7 @@
       "source": "Adzuna",
       "datePosted": "2026-12-02T00:13:13Z",
       "dateFound": "2026-12-14T02:17:01.020Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Bank of Montreal",
@@ -382,7 +502,7 @@
       "source": "Adzuna",
       "datePosted": "2026-12-02T02:20:34Z",
       "dateFound": "2026-12-14T02:17:01.020Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "The RMR Group",
@@ -392,7 +512,7 @@
       "source": "Adzuna",
       "datePosted": "2026-12-04T11:08:25Z",
       "dateFound": "2026-12-14T02:17:01.020Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "The RMR Group",
@@ -402,87 +522,87 @@
       "source": "Adzuna",
       "datePosted": "2026-12-04T11:08:25Z",
       "dateFound": "2026-12-14T02:17:01.020Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Highmark Health",
       "title": "Summer 2027 Technical Analyst enGen Undergraduate Intern",
       "location": "Archer, Laramie County",
-      "url": "https://www.adzuna.com/land/ad/5956423930?se=dKbu1C_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=E3D08AB87925AE4F856B2BC9B0AB9FCAF37CD59B",
+      "url": "https://www.adzuna.com/land/ad/5956423930?se=zCMsA_j-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=E3D08AB87925AE4F856B2BC9B0AB9FCAF37CD59B",
       "source": "Adzuna",
       "datePosted": "2026-11-06T23:23:40Z",
       "dateFound": "2026-12-14T02:17:01.020Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Highmark Health",
       "title": "Summer 2027 Technical Analyst enGen Undergraduate Intern",
       "location": "Topeka, Shawnee County",
-      "url": "https://www.adzuna.com/land/ad/5957091884?se=dKbu1C_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=A84AA7568A69BC598CA8EDC3AB4B36FA0E217F0E",
+      "url": "https://www.adzuna.com/land/ad/5957091884?se=zCMsA_j-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=A84AA7568A69BC598CA8EDC3AB4B36FA0E217F0E",
       "source": "Adzuna",
       "datePosted": "2026-11-07T09:17:49Z",
       "dateFound": "2026-12-14T02:17:01.020Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Highmark Health",
       "title": "Summer 2027 Technical Analyst enGen Undergraduate Intern",
       "location": "Annapolis, Anne Arundel County",
-      "url": "https://www.adzuna.com/land/ad/5957095948?se=dKbu1C_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=C4B93487C2675596D2E6E774B542F52139BD9797",
+      "url": "https://www.adzuna.com/land/ad/5957095948?se=zCMsA_j-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=C4B93487C2675596D2E6E774B542F52139BD9797",
       "source": "Adzuna",
       "datePosted": "2026-11-07T09:19:04Z",
       "dateFound": "2026-12-14T02:17:01.020Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Highmark Health",
       "title": "Summer 2027 Technical Analyst enGen Undergraduate Intern",
       "location": "Chisolm, Montgomery County",
-      "url": "https://www.adzuna.com/land/ad/5957091707?se=dKbu1C_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=169D8FB0E2D2C160C909F578D9589009F78CCDD0",
+      "url": "https://www.adzuna.com/land/ad/5957091707?se=zCMsA_j-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=169D8FB0E2D2C160C909F578D9589009F78CCDD0",
       "source": "Adzuna",
       "datePosted": "2026-11-07T09:17:46Z",
       "dateFound": "2026-12-14T02:17:01.020Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Highmark Health",
       "title": "Summer 2027 Technical Analyst enGen Undergraduate Intern",
       "location": "Montpelier, Washington County",
-      "url": "https://www.adzuna.com/land/ad/5956506370?se=dKbu1C_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=1B8AD852E46EA8126AB3149F8489A86DED2D4560",
+      "url": "https://www.adzuna.com/land/ad/5956506370?se=zCMsA_j-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=1B8AD852E46EA8126AB3149F8489A86DED2D4560",
       "source": "Adzuna",
       "datePosted": "2026-11-07T00:32:32Z",
       "dateFound": "2026-12-14T02:17:01.020Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Highmark Health",
       "title": "Summer 2027 Technical Analyst enGen Undergraduate Intern",
       "location": "Sacramento, Sacramento County",
-      "url": "https://www.adzuna.com/land/ad/5957048507?se=dKbu1C_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=F66344BF8E34D97404CA9B1AD90E758DD0D5466E",
+      "url": "https://www.adzuna.com/land/ad/5957048507?se=zCMsA_j-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=F66344BF8E34D97404CA9B1AD90E758DD0D5466E",
       "source": "Adzuna",
       "datePosted": "2026-11-07T08:53:53Z",
       "dateFound": "2026-12-14T02:17:01.020Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Highmark Health",
       "title": "Summer 2027 Technical Analyst enGen Undergraduate Intern",
       "location": "Boise, Ada County",
-      "url": "https://www.adzuna.com/land/ad/5957045927?se=dKbu1C_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=470D2828A7B638A1D8805CF013DA4D62581098DB",
+      "url": "https://www.adzuna.com/land/ad/5957045927?se=zCMsA_j-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=470D2828A7B638A1D8805CF013DA4D62581098DB",
       "source": "Adzuna",
       "datePosted": "2026-11-07T08:48:33Z",
       "dateFound": "2026-12-14T02:17:01.020Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Highmark Health",
       "title": "Summer 2027 Technical Analyst enGen Undergraduate Intern",
       "location": "Providence, Providence County",
-      "url": "https://www.adzuna.com/land/ad/5956430982?se=dKbu1C_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=BD8B770AE1109F1975FBC40B0ABD5AD9756BDE67",
+      "url": "https://www.adzuna.com/land/ad/5956430982?se=zCMsA_j-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=BD8B770AE1109F1975FBC40B0ABD5AD9756BDE67",
       "source": "Adzuna",
       "datePosted": "2026-11-06T23:28:18Z",
       "dateFound": "2026-12-14T02:17:01.020Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Duetti",
@@ -492,7 +612,7 @@
       "source": "Adzuna",
       "datePosted": "2026-11-18T09:38:42Z",
       "dateFound": "2026-12-14T02:17:01.020Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "WSFS Bank",
@@ -512,17 +632,17 @@
       "source": "Adzuna",
       "datePosted": "2026-11-11T06:16:08Z",
       "dateFound": "2026-12-14T02:17:01.020Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Wawa",
-      "title": "Finance Internship",
+      "title": "Business Insights and Analytics Internship",
       "location": "US",
       "url": "https://www.adzuna.com/details/5923093988?utm_medium=api&utm_source=3411d734",
       "source": "Adzuna",
       "datePosted": "2026-10-11T06:47:55Z",
       "dateFound": "2026-12-13T02:30:17.586Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Highmark Health",
@@ -552,7 +672,7 @@
       "source": "Greenhouse",
       "datePosted": "2026-12-11T18:52:12-05:00",
       "dateFound": "2026-12-12T03:54:12.788Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Morningstar",
@@ -572,7 +692,7 @@
       "source": "Adzuna",
       "datePosted": "2026-11-28T07:56:12Z",
       "dateFound": "2026-12-12T03:54:12.788Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Cerity Partners Management",
@@ -632,7 +752,7 @@
       "source": "Adzuna",
       "datePosted": "2026-12-09T07:50:05Z",
       "dateFound": "2026-12-12T03:54:12.788Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Ally",
@@ -652,7 +772,7 @@
       "source": "Greenhouse",
       "datePosted": "2026-12-10T18:31:32-05:00",
       "dateFound": "2026-12-11T04:01:32.130Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "WithumSmith+Brown PC",
@@ -682,7 +802,7 @@
       "source": "Adzuna",
       "datePosted": "2026-12-09T05:33:10Z",
       "dateFound": "2026-12-11T04:01:32.130Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Colonial Group",
@@ -692,7 +812,7 @@
       "source": "Adzuna",
       "datePosted": "2026-12-09T01:25:11Z",
       "dateFound": "2026-12-10T01:13:15.317Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Army Navy Country Club",
@@ -702,17 +822,17 @@
       "source": "Adzuna",
       "datePosted": "2026-10-16T04:34:31Z",
       "dateFound": "2026-12-10T01:13:15.317Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Nestle",
       "title": "2027 Finance & Accounting Internship",
       "location": "Solon, Cuyahoga County",
-      "url": "https://www.adzuna.com/land/ad/5996078549?se=ZMW11i_-8RGyMagwGNGV9w&utm_medium=api&utm_source=3411d734&v=79CF650F8C80211AB5885B698F17789CC1CC827A",
+      "url": "https://www.adzuna.com/land/ad/5996078549?se=0NQlBPj-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=79CF650F8C80211AB5885B698F17789CC1CC827A",
       "source": "Adzuna",
       "datePosted": "2026-12-09T08:32:44Z",
       "dateFound": "2026-12-10T01:13:15.317Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Nestle",
@@ -742,7 +862,7 @@
       "source": "Adzuna",
       "datePosted": "2026-12-01T05:46:35Z",
       "dateFound": "2026-12-06T18:59:34.803Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "SharkNinja",
@@ -752,7 +872,7 @@
       "source": "Adzuna",
       "datePosted": "2026-11-12T09:06:21Z",
       "dateFound": "2026-12-06T18:59:34.803Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "CohnReznick",
@@ -762,7 +882,7 @@
       "source": "Adzuna",
       "datePosted": "2026-11-07T00:32:14Z",
       "dateFound": "2026-12-06T18:59:34.803Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Molex",
@@ -798,11 +918,11 @@
       "company": "Target",
       "title": "MBA Intern, Finance Leadership Development Program (FLDP) Internship - (Summer 2027)",
       "location": "Minneapolis, Hennepin County",
-      "url": "https://www.adzuna.com/land/ad/5859190329?se=KqJW1C_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=0AD884F6484C3C00C56BD65D8BF7A0B4A1D89B91",
+      "url": "https://www.adzuna.com/land/ad/5859190329?se=0NQlBPj-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=0AD884F6484C3C00C56BD65D8BF7A0B4A1D89B91",
       "source": "Adzuna",
       "datePosted": "2026-08-27T22:58:09Z",
       "dateFound": "2026-12-05T19:01:47.006Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "ADTM Adenza Technology de Mexico S de RL de CV",
@@ -822,7 +942,7 @@
       "source": "Adzuna",
       "datePosted": "2026-12-04T08:18:44Z",
       "dateFound": "2026-12-04T19:32:02.243Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Progress Rail Services Corp.",
@@ -842,7 +962,7 @@
       "source": "Adzuna",
       "datePosted": "2026-12-03T05:34:03Z",
       "dateFound": "2026-12-04T19:32:02.243Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "T-Mobile USA, Inc.",
@@ -852,7 +972,7 @@
       "source": "Adzuna",
       "datePosted": "2026-12-03T22:55:54Z",
       "dateFound": "2026-12-04T19:32:02.243Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "T-Mobile",
@@ -872,7 +992,7 @@
       "source": "Adzuna",
       "datePosted": "2026-12-03T22:55:54Z",
       "dateFound": "2026-12-04T19:32:02.243Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "T-Mobile USA, Inc.",
@@ -882,17 +1002,17 @@
       "source": "Adzuna",
       "datePosted": "2026-12-03T22:55:54Z",
       "dateFound": "2026-12-04T19:32:02.243Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Ralliant",
       "title": "Marketing Analyst Intern (Summer 2027)",
       "location": "West Slope, Washington County",
-      "url": "https://www.adzuna.com/land/ad/5988009433?se=dKbu1C_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=3493CFD51B4CEB9F2DB3CB857DF6EAB9A8F599AC",
+      "url": "https://www.adzuna.com/land/ad/5988009433?se=zCMsA_j-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=3493CFD51B4CEB9F2DB3CB857DF6EAB9A8F599AC",
       "source": "Adzuna",
       "datePosted": "2026-12-03T08:20:02Z",
       "dateFound": "2026-12-04T19:32:02.243Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Brookfield Properties",
@@ -902,27 +1022,27 @@
       "source": "Adzuna",
       "datePosted": "2026-10-01T10:30:04Z",
       "dateFound": "2026-12-03T13:02:08.921Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "BMO Financial Group",
       "title": "Analyst, Summer 2027 (Internship) - 10 Weeks",
       "location": "Tyler Park, Hudson County",
-      "url": "https://www.adzuna.com/land/ad/5986321035?se=dKbu1C_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=DC063A459CEEDF73D95B15F84A969A4F5615F654",
+      "url": "https://www.adzuna.com/land/ad/5986321035?se=zCMsA_j-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=DC063A459CEEDF73D95B15F84A969A4F5615F654",
       "source": "Adzuna",
       "datePosted": "2026-12-02T08:30:06Z",
       "dateFound": "2026-12-03T13:02:08.921Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "BMO Financial Group",
       "title": "Analyst, Summer 2027 (Internship) - 10 Weeks",
       "location": "Grand Central, Manhattan",
-      "url": "https://www.adzuna.com/land/ad/5986262090?se=dKbu1C_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=81A84C936860FDA2A8D502D1356A0F4BAB0D7296",
+      "url": "https://www.adzuna.com/land/ad/5986262090?se=zCMsA_j-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=81A84C936860FDA2A8D502D1356A0F4BAB0D7296",
       "source": "Adzuna",
       "datePosted": "2026-12-02T08:12:24Z",
       "dateFound": "2026-12-03T13:02:08.921Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Robinhood",
@@ -932,7 +1052,7 @@
       "source": "Greenhouse",
       "datePosted": "2026-12-01T03:00:35-05:00",
       "dateFound": "2026-12-02T08:23:24.907Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Robinhood",
@@ -942,7 +1062,7 @@
       "source": "Greenhouse",
       "datePosted": "2026-12-01T03:00:35-05:00",
       "dateFound": "2026-12-02T08:23:24.907Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Robinhood",
@@ -952,7 +1072,7 @@
       "source": "Greenhouse",
       "datePosted": "2026-12-01T03:00:34-05:00",
       "dateFound": "2026-12-02T08:23:24.907Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Robinhood",
@@ -962,7 +1082,7 @@
       "source": "Greenhouse",
       "datePosted": "2026-12-01T03:00:35-05:00",
       "dateFound": "2026-12-02T08:23:24.907Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Robinhood",
@@ -972,7 +1092,7 @@
       "source": "Greenhouse",
       "datePosted": "2026-12-01T03:00:34-05:00",
       "dateFound": "2026-12-02T08:23:24.907Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Robinhood",
@@ -982,7 +1102,7 @@
       "source": "Greenhouse",
       "datePosted": "2026-12-01T03:00:35-05:00",
       "dateFound": "2026-12-02T08:23:24.907Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Robinhood",
@@ -992,7 +1112,7 @@
       "source": "Greenhouse",
       "datePosted": "2026-12-01T13:04:51-05:00",
       "dateFound": "2026-12-02T08:23:24.907Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Robinhood",
@@ -1002,7 +1122,7 @@
       "source": "Greenhouse",
       "datePosted": "2026-12-01T03:00:35-05:00",
       "dateFound": "2026-12-02T08:23:24.907Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Robinhood",
@@ -1012,7 +1132,7 @@
       "source": "Greenhouse",
       "datePosted": "2026-12-01T03:00:35-05:00",
       "dateFound": "2026-12-02T08:23:24.907Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Robinhood",
@@ -1022,7 +1142,7 @@
       "source": "Greenhouse",
       "datePosted": "2026-12-01T12:01:20-05:00",
       "dateFound": "2026-12-02T08:23:24.907Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Robinhood",
@@ -1032,7 +1152,7 @@
       "source": "Greenhouse",
       "datePosted": "2026-12-01T12:30:00-05:00",
       "dateFound": "2026-12-02T08:23:24.907Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Robinhood",
@@ -1042,7 +1162,7 @@
       "source": "Greenhouse",
       "datePosted": "2026-12-01T03:00:35-05:00",
       "dateFound": "2026-12-02T08:23:24.907Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Robinhood",
@@ -1052,7 +1172,7 @@
       "source": "Greenhouse",
       "datePosted": "2026-12-01T12:30:00-05:00",
       "dateFound": "2026-12-02T08:23:24.907Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Robinhood",
@@ -1062,7 +1182,7 @@
       "source": "Greenhouse",
       "datePosted": "2026-12-01T03:00:35-05:00",
       "dateFound": "2026-12-02T08:23:24.907Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Robinhood",
@@ -1072,7 +1192,7 @@
       "source": "Greenhouse",
       "datePosted": "2026-12-01T03:00:35-05:00",
       "dateFound": "2026-12-02T08:23:24.907Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Robinhood",
@@ -1082,7 +1202,7 @@
       "source": "Greenhouse",
       "datePosted": "2026-12-01T03:00:33-05:00",
       "dateFound": "2026-12-02T08:23:24.907Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "AutoNation",
@@ -1552,7 +1672,7 @@
       "source": "Adzuna",
       "datePosted": "2026-10-15T10:48:53Z",
       "dateFound": "2026-11-28T18:36:55.460Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Pivotal",
@@ -1562,7 +1682,7 @@
       "source": "Adzuna",
       "datePosted": "2026-11-21T23:20:44Z",
       "dateFound": "2026-11-28T18:36:55.460Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Pivotal",
@@ -1572,7 +1692,7 @@
       "source": "Adzuna",
       "datePosted": "2026-11-22T03:07:08Z",
       "dateFound": "2026-11-28T18:36:55.460Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Enterprise Rent-A-Car",
@@ -1582,7 +1702,7 @@
       "source": "Adzuna",
       "datePosted": "2026-10-06T10:35:57Z",
       "dateFound": "2026-11-28T18:36:55.460Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Enterprise Mobility",
@@ -1772,7 +1892,7 @@
       "source": "Adzuna",
       "datePosted": "2026-10-19T07:44:36Z",
       "dateFound": "2026-11-28T18:36:55.460Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Ally",
@@ -1812,7 +1932,7 @@
       "source": "Adzuna",
       "datePosted": "2026-11-27T02:25:56Z",
       "dateFound": "2026-11-27T19:45:15.005Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Piper Sandler",
@@ -1828,11 +1948,11 @@
       "company": "JLL",
       "title": "Capital Markets Summer 2027 Internship - Tampa, FL",
       "location": "US",
-      "url": "https://www.adzuna.com/land/ad/5979342558?se=rGUw0y_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=729AC561EDDE95A1976C72EA412C927788124B14",
+      "url": "https://www.adzuna.com/land/ad/5979342558?se=wmqqAfj-8RGMvsdaCeiFug&utm_medium=api&utm_source=3411d734&v=729AC561EDDE95A1976C72EA412C927788124B14",
       "source": "Adzuna",
       "datePosted": "2026-11-26T03:43:22Z",
       "dateFound": "2026-11-26T19:56:12.032Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Royal Bank of Canada",
@@ -1922,7 +2042,7 @@
       "source": "Adzuna",
       "datePosted": "2026-11-15T02:50:19Z",
       "dateFound": "2026-11-22T18:10:10.630Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Pentair",
@@ -1942,7 +2062,7 @@
       "source": "Adzuna",
       "datePosted": "2026-08-29T21:15:07Z",
       "dateFound": "2026-11-22T18:10:10.630Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "RRA Capital",
@@ -1962,7 +2082,7 @@
       "source": "Adzuna",
       "datePosted": "2026-11-21T23:21:02Z",
       "dateFound": "2026-11-22T18:10:10.630Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Padagis",
@@ -1972,17 +2092,17 @@
       "source": "Adzuna",
       "datePosted": "2026-11-20T08:52:38Z",
       "dateFound": "2026-11-22T18:10:10.630Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Continental Tire the Americas, LLC",
       "title": "2027 Internship - Finance & Controlling (Hoosier Racing Tire)",
       "location": "Plymouth, Marshall County",
-      "url": "https://www.adzuna.com/land/ad/5970319682?se=ZMW11i_-8RGyMagwGNGV9w&utm_medium=api&utm_source=3411d734&v=A59303C156B5E491BAC2F564D05182908002E89A",
+      "url": "https://www.adzuna.com/land/ad/5970319682?se=0NQlBPj-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=A59303C156B5E491BAC2F564D05182908002E89A",
       "source": "Adzuna",
       "datePosted": "2026-11-18T08:13:21Z",
       "dateFound": "2026-11-22T18:10:10.630Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Raymond James Financial, Inc.",
@@ -2042,7 +2162,7 @@
       "source": "Adzuna",
       "datePosted": "2026-10-28T06:32:03Z",
       "dateFound": "2026-11-20T18:55:59.113Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Highmark Health",
@@ -2132,27 +2252,27 @@
       "source": "Adzuna",
       "datePosted": "2026-11-17T08:29:23Z",
       "dateFound": "2026-11-17T19:30:23.225Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "BAE Systems",
       "title": "Customer Analyst Intern - Summer 2027",
       "location": "Fort Wayne, Allen County",
-      "url": "https://www.adzuna.com/land/ad/5967788730?se=dKbu1C_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=0DA06C77D87EB8AB67FD9B99FB97A03831B56075",
+      "url": "https://www.adzuna.com/land/ad/5967788730?se=zCMsA_j-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=0DA06C77D87EB8AB67FD9B99FB97A03831B56075",
       "source": "Adzuna",
       "datePosted": "2026-11-16T08:27:32Z",
       "dateFound": "2026-11-16T20:45:25.501Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "BAE Systems",
       "title": "Programmer Analyst Intern - Summer 2027",
       "location": "Fort Wayne, Allen County",
-      "url": "https://www.adzuna.com/land/ad/5967788755?se=dKbu1C_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=423E43A8E2310321BFAA4F68A9B37666B55B0C77",
+      "url": "https://www.adzuna.com/land/ad/5967788755?se=zCMsA_j-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=423E43A8E2310321BFAA4F68A9B37666B55B0C77",
       "source": "Adzuna",
       "datePosted": "2026-11-16T08:27:32Z",
       "dateFound": "2026-11-16T20:45:25.501Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Jefferies",
@@ -2172,7 +2292,7 @@
       "source": "Greenhouse",
       "datePosted": "2026-11-13T16:14:12-05:00",
       "dateFound": "2026-11-14T16:48:36.915Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Mansfield Energy",
@@ -2182,7 +2302,7 @@
       "source": "Adzuna",
       "datePosted": "2026-11-14T05:10:27Z",
       "dateFound": "2026-11-14T16:48:36.915Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "DICK'S Sporting Goods",
@@ -2222,7 +2342,7 @@
       "source": "Adzuna",
       "datePosted": "2026-11-13T01:39:45Z",
       "dateFound": "2026-11-13T18:19:29.107Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Stout",
@@ -2232,7 +2352,7 @@
       "source": "Adzuna",
       "datePosted": "2026-11-13T09:10:26Z",
       "dateFound": "2026-11-13T18:19:29.107Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Geronimo Power",
@@ -2288,21 +2408,21 @@
       "company": "Pathway Capital Management",
       "title": "Summer Analyst 2027",
       "location": "Newport Beach, Orange County",
-      "url": "https://www.adzuna.com/land/ad/5962885683?se=dKbu1C_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=ED9E3CA153CA3DD8C06D4EE7BC5CC71406A74096",
+      "url": "https://www.adzuna.com/land/ad/5962885683?se=zCMsA_j-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=ED9E3CA153CA3DD8C06D4EE7BC5CC71406A74096",
       "source": "Adzuna",
       "datePosted": "2026-11-12T04:54:49Z",
       "dateFound": "2026-11-12T18:39:31.209Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Pathway Capital Management",
       "title": "Summer Analyst 2027 - Rhode Island",
       "location": "Providence, Providence County",
-      "url": "https://www.adzuna.com/land/ad/5962664931?se=dKbu1C_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=FA97EEF4F6F909852DCD17F0E8CFD06FD0125672",
+      "url": "https://www.adzuna.com/land/ad/5962664931?se=zCMsA_j-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=FA97EEF4F6F909852DCD17F0E8CFD06FD0125672",
       "source": "Adzuna",
       "datePosted": "2026-11-12T01:11:06Z",
       "dateFound": "2026-11-12T18:39:31.209Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Mansfield Energy",
@@ -2312,7 +2432,7 @@
       "source": "Adzuna",
       "datePosted": "2026-11-12T05:31:26Z",
       "dateFound": "2026-11-12T18:39:31.209Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Jefferies",
@@ -2372,7 +2492,7 @@
       "source": "Adzuna",
       "datePosted": "2026-11-11T04:37:23Z",
       "dateFound": "2026-11-11T18:15:54.844Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "NBC Universal",
@@ -2532,7 +2652,7 @@
       "source": "Greenhouse",
       "datePosted": "2026-12-15T02:58:24-05:00",
       "dateFound": "2026-11-05T18:25:07.561Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "State Street",
@@ -2558,11 +2678,11 @@
       "company": "Allison Transmission",
       "title": "Business Analyst Intern - Summer 2027",
       "location": "Uptown, Marion County",
-      "url": "https://www.adzuna.com/land/ad/5954233329?se=dKbu1C_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=CD6D2C42ACD78CF8EAFE6BA2818B61C1BF9682C7",
+      "url": "https://www.adzuna.com/land/ad/5954233329?se=zCMsA_j-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=CD6D2C42ACD78CF8EAFE6BA2818B61C1BF9682C7",
       "source": "Adzuna",
       "datePosted": "2026-11-05T08:01:39Z",
       "dateFound": "2026-11-05T18:25:07.561Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Galaxy",
@@ -2572,7 +2692,7 @@
       "source": "Adzuna",
       "datePosted": "2026-11-04T10:21:20Z",
       "dateFound": "2026-11-04T18:21:52.314Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "FCP",
@@ -2588,11 +2708,11 @@
       "company": "Citigroup",
       "title": "Banking - Investment Banking, Summer Associate, New York (North America - 2027)",
       "location": "Grand Central, Manhattan",
-      "url": "https://www.adzuna.com/land/ad/5953110162?se=kEL-1S_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=64A0EFBBD843E19FDD2B8068D7DCAE905E3A4E2F",
+      "url": "https://www.adzuna.com/land/ad/5953110162?se=JszOA_j-8RGZx7AhyvIdYA&utm_medium=api&utm_source=3411d734&v=64A0EFBBD843E19FDD2B8068D7DCAE905E3A4E2F",
       "source": "Adzuna",
       "datePosted": "2026-11-04T10:41:49Z",
       "dateFound": "2026-11-04T18:21:52.314Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "CITIGROUP",
@@ -2602,7 +2722,7 @@
       "source": "Adzuna",
       "datePosted": "2026-11-04T08:12:56Z",
       "dateFound": "2026-11-04T18:21:52.314Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Houlihan Lokey",
@@ -2662,17 +2782,17 @@
       "source": "Adzuna",
       "datePosted": "2026-11-03T10:56:45Z",
       "dateFound": "2026-11-03T18:11:02.810Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Under Armour, Inc.",
       "title": "2027 Summer Internship, Finance and Accounting",
       "location": "Druid, Baltimore",
-      "url": "https://www.adzuna.com/land/ad/5905499967?se=ZMW11i_-8RGyMagwGNGV9w&utm_medium=api&utm_source=3411d734&v=8F4DB6EE6E6D9C6DD642F1BDF0EF4F93F6DFCC47",
+      "url": "https://www.adzuna.com/land/ad/5905499967?se=0NQlBPj-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=8F4DB6EE6E6D9C6DD642F1BDF0EF4F93F6DFCC47",
       "source": "Adzuna",
       "datePosted": "2026-10-01T07:10:15Z",
       "dateFound": "2026-11-03T18:11:02.810Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Hasbro",
@@ -2682,7 +2802,7 @@
       "source": "Adzuna",
       "datePosted": "2026-10-29T14:38:31Z",
       "dateFound": "2026-11-01T16:58:27.345Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "WVU Medicine",
@@ -2702,7 +2822,7 @@
       "source": "Adzuna",
       "datePosted": "2026-10-30T04:44:06Z",
       "dateFound": "2026-10-31T15:55:40.519Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "TTI",
@@ -2712,7 +2832,7 @@
       "source": "Adzuna",
       "datePosted": "2026-10-09T00:49:38Z",
       "dateFound": "2026-10-26T17:05:20.603Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Citi",
@@ -2748,21 +2868,21 @@
       "company": "SanDisk",
       "title": "Finance & Accounting Internship (Bachelors, Summer 2027)",
       "location": "Milpitas, Santa Clara County",
-      "url": "https://www.adzuna.com/land/ad/5939150824?se=ZMW11i_-8RGyMagwGNGV9w&utm_medium=api&utm_source=3411d734&v=9A7FCFFBE35F9509D6A7966A6BE8941EF64D49AC",
+      "url": "https://www.adzuna.com/land/ad/5939150824?se=0NQlBPj-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=9A7FCFFBE35F9509D6A7966A6BE8941EF64D49AC",
       "source": "Adzuna",
       "datePosted": "2026-10-23T07:19:11Z",
       "dateFound": "2026-10-23T15:34:24.388Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "SanDisk",
       "title": "Finance & Accounting Internship (MBA, Summer 2027)",
       "location": "Milpitas, Santa Clara County",
-      "url": "https://www.adzuna.com/land/ad/5939150842?se=ZMW11i_-8RGyMagwGNGV9w&utm_medium=api&utm_source=3411d734&v=EE0DAD3737C2BF183188A860460F05EB1F66F3F3",
+      "url": "https://www.adzuna.com/land/ad/5939150842?se=0NQlBPj-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=EE0DAD3737C2BF183188A860460F05EB1F66F3F3",
       "source": "Adzuna",
       "datePosted": "2026-10-23T07:19:11Z",
       "dateFound": "2026-10-23T15:34:24.388Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Everest Group",
@@ -2772,7 +2892,7 @@
       "source": "Adzuna",
       "datePosted": "2026-10-23T00:18:46Z",
       "dateFound": "2026-10-23T15:34:24.388Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Citi",
@@ -2803,26 +2923,6 @@
       "datePosted": "2026-10-22T12:26:16Z",
       "dateFound": "2026-10-23T15:34:24.388Z",
       "lastSeen": "2026-11-25T20:19:19.158Z"
-    },
-    {
-      "company": "Citigroup",
-      "title": "Banking - Investment Banking, Summer Associate, San Francisco Healthcare (North America - 2027)",
-      "location": "SoMa, San Francisco",
-      "url": "https://www.adzuna.com/land/ad/5939123956?se=fkLA8J_m8RGB-bDIy5dDgQ&utm_medium=api&utm_source=3411d734&v=DA4A6016F4D383F3F3A3F7A9358ECA201F6E8191",
-      "source": "Adzuna",
-      "datePosted": "2026-10-23T07:09:11Z",
-      "dateFound": "2026-10-23T15:34:24.388Z",
-      "lastSeen": "2026-11-22T18:10:10.630Z"
-    },
-    {
-      "company": "Citigroup",
-      "title": "Banking - Investment Banking, Summer Associate, San Francisco Technology (North America - 2027)",
-      "location": "SoMa, San Francisco",
-      "url": "https://www.adzuna.com/land/ad/5939123934?se=fkLA8J_m8RGB-bDIy5dDgQ&utm_medium=api&utm_source=3411d734&v=1555F12A13E6FBDAB92E3BB691A32F6F579A561A",
-      "source": "Adzuna",
-      "datePosted": "2026-10-23T07:09:11Z",
-      "dateFound": "2026-10-23T15:34:24.388Z",
-      "lastSeen": "2026-11-22T18:10:10.630Z"
     },
     {
       "company": "Cantor Fitzgerald",
@@ -2962,7 +3062,7 @@
       "source": "Adzuna",
       "datePosted": "2026-10-17T06:44:33Z",
       "dateFound": "2026-10-17T14:00:14.893Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Lowe's Home Centers",
@@ -2972,7 +3072,7 @@
       "source": "Adzuna",
       "datePosted": "2026-10-08T06:44:50Z",
       "dateFound": "2026-10-17T14:00:14.893Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Highmark Health",
@@ -3032,7 +3132,7 @@
       "source": "Adzuna",
       "datePosted": "2026-10-16T09:31:00Z",
       "dateFound": "2026-10-16T15:05:11.425Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "IMC Trading",
@@ -3042,7 +3142,7 @@
       "source": "Greenhouse",
       "datePosted": "2026-12-15T02:58:24-05:00",
       "dateFound": "2026-10-15T15:25:17.517Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Wabtec Corporation",
@@ -3052,7 +3152,7 @@
       "source": "Adzuna",
       "datePosted": "2026-08-19T21:47:39Z",
       "dateFound": "2026-10-15T15:25:17.517Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "TE Connectivity",
@@ -3062,7 +3162,7 @@
       "source": "Adzuna",
       "datePosted": "2026-07-22T21:22:39Z",
       "dateFound": "2026-10-15T15:25:17.517Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "GSK",
@@ -3072,7 +3172,7 @@
       "source": "Adzuna",
       "datePosted": "2026-09-04T01:46:48Z",
       "dateFound": "2026-10-15T15:25:17.517Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Lowe's Home Centers",
@@ -3082,7 +3182,7 @@
       "source": "Adzuna",
       "datePosted": "2026-10-08T02:09:06Z",
       "dateFound": "2026-10-15T15:25:17.517Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Highmark Health",
@@ -3138,11 +3238,11 @@
       "company": "Amazon",
       "title": "Business Analyst Intern - Summer 2027",
       "location": "Bellevue, King County",
-      "url": "https://www.adzuna.com/land/ad/5924127996?se=dKbu1C_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=E93C84492D0FE1AFC2C6D3A9F2EEB4C5CFC74FC3",
+      "url": "https://www.adzuna.com/land/ad/5924127996?se=zCMsA_j-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=E93C84492D0FE1AFC2C6D3A9F2EEB4C5CFC74FC3",
       "source": "Adzuna",
       "datePosted": "2026-10-12T07:11:24Z",
       "dateFound": "2026-10-14T15:39:31.566Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Watts Water Technologies",
@@ -3152,27 +3252,27 @@
       "source": "Adzuna",
       "datePosted": "2026-10-13T00:46:53Z",
       "dateFound": "2026-10-13T17:53:01.223Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Lowe's",
       "title": "Finance Intern - Graduate Internship - Summer 2027",
       "location": "Doolie, Iredell County",
-      "url": "https://www.adzuna.com/land/ad/5922078851?se=ZMW11i_-8RGyMagwGNGV9w&utm_medium=api&utm_source=3411d734&v=65DD7E424F2733E49BE98E9A19B161CF6794045C",
+      "url": "https://www.adzuna.com/land/ad/5922078851?se=0NQlBPj-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=65DD7E424F2733E49BE98E9A19B161CF6794045C",
       "source": "Adzuna",
       "datePosted": "2026-10-10T07:21:37Z",
       "dateFound": "2026-10-10T16:04:55.576Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Lowe's",
       "title": "Finance Intern - Undergrad Internship - Summer 2027",
       "location": "Doolie, Iredell County",
-      "url": "https://www.adzuna.com/land/ad/5922078868?se=ZMW11i_-8RGyMagwGNGV9w&utm_medium=api&utm_source=3411d734&v=2BF299B79A99880E73A1E7E0D9EA14D5ABA903C7",
+      "url": "https://www.adzuna.com/land/ad/5922078868?se=0NQlBPj-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=2BF299B79A99880E73A1E7E0D9EA14D5ABA903C7",
       "source": "Adzuna",
       "datePosted": "2026-10-10T07:21:37Z",
       "dateFound": "2026-10-10T16:04:55.576Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "MLG Capital",
@@ -3182,7 +3282,7 @@
       "source": "Adzuna",
       "datePosted": "2026-10-09T05:55:34Z",
       "dateFound": "2026-10-09T17:15:44.116Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "CAPTRUST",
@@ -3192,17 +3292,17 @@
       "source": "Adzuna",
       "datePosted": "2026-10-08T10:57:43Z",
       "dateFound": "2026-10-09T17:15:44.116Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Enterprise Mobility",
       "title": "Intern - IT Business Analyst, Summer 2027",
       "location": "Wellston, Saint Louis County",
-      "url": "https://www.adzuna.com/land/ad/5889144669?se=dKbu1C_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=F4F15ED6817783DBE74672EF425F17A02CEA574C",
+      "url": "https://www.adzuna.com/land/ad/5889144669?se=zCMsA_j-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=F4F15ED6817783DBE74672EF425F17A02CEA574C",
       "source": "Adzuna",
       "datePosted": "2026-09-18T06:56:53Z",
       "dateFound": "2026-10-08T17:40:35.321Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Flow Traders",
@@ -3222,7 +3322,7 @@
       "source": "Greenhouse",
       "datePosted": "2026-12-15T02:58:24-05:00",
       "dateFound": "2026-10-06T17:01:02.921Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "IMC Trading",
@@ -3232,7 +3332,7 @@
       "source": "Greenhouse",
       "datePosted": "2026-12-15T02:58:24-05:00",
       "dateFound": "2026-10-02T16:26:48.551Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "LOS ANGELES DODGERS LLC",
@@ -3252,7 +3352,7 @@
       "source": "Adzuna",
       "datePosted": "2026-09-30T10:15:39Z",
       "dateFound": "2026-09-30T16:36:04.814Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Aeris Partners",
@@ -3262,7 +3362,7 @@
       "source": "Adzuna",
       "datePosted": "2026-09-30T05:21:27Z",
       "dateFound": "2026-09-30T16:36:04.814Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Banco Santander",
@@ -3282,7 +3382,7 @@
       "source": "Adzuna",
       "datePosted": "2026-09-23T13:51:32Z",
       "dateFound": "2026-09-24T15:38:55.193Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Nomura Global Campus",
@@ -3292,7 +3392,7 @@
       "source": "Adzuna",
       "datePosted": "2026-09-24T06:22:22Z",
       "dateFound": "2026-09-24T15:38:55.193Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Aramco Americas Company",
@@ -3302,7 +3402,7 @@
       "source": "Adzuna",
       "datePosted": "2026-09-23T13:43:23Z",
       "dateFound": "2026-09-24T15:38:55.193Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Willis Johnson Wealth",
@@ -3332,7 +3432,7 @@
       "source": "Adzuna",
       "datePosted": "2026-09-20T01:09:14Z",
       "dateFound": "2026-09-20T14:23:56.721Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Willis Johnson Wealth",
@@ -3362,7 +3462,7 @@
       "source": "Adzuna",
       "datePosted": "2026-09-19T04:35:11Z",
       "dateFound": "2026-09-19T14:05:21.066Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Banco Santander",
@@ -3382,17 +3482,17 @@
       "source": "Adzuna",
       "datePosted": "2026-08-08T01:22:08Z",
       "dateFound": "2026-09-18T14:43:29.855Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Oshkosh Corporation",
       "title": "Pricing Analyst Intern (Summer 2027)",
       "location": "Roy, Weber County",
-      "url": "https://www.adzuna.com/land/ad/5887563671?se=dKbu1C_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=B2BC8EEAEAB57B38895A136312C5562F46AA00EF",
+      "url": "https://www.adzuna.com/land/ad/5887563671?se=zCMsA_j-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=B2BC8EEAEAB57B38895A136312C5562F46AA00EF",
       "source": "Adzuna",
       "datePosted": "2026-09-17T06:50:43Z",
       "dateFound": "2026-09-17T15:23:49.723Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "JLL",
@@ -3422,7 +3522,7 @@
       "source": "Greenhouse",
       "datePosted": "2026-10-13T12:00:53-04:00",
       "dateFound": "2026-09-14T16:43:27.485Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Robinhood",
@@ -3432,7 +3532,7 @@
       "source": "Greenhouse",
       "datePosted": "2026-11-10T18:59:08-05:00",
       "dateFound": "2026-09-14T16:43:27.485Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "JLL",
@@ -3472,7 +3572,7 @@
       "source": "Adzuna",
       "datePosted": "2026-09-13T07:16:30Z",
       "dateFound": "2026-09-13T14:45:26.339Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Smurfit Westrock",
@@ -3492,7 +3592,7 @@
       "source": "Adzuna",
       "datePosted": "2026-09-12T06:37:10Z",
       "dateFound": "2026-09-12T13:49:00.946Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Perpay",
@@ -3502,7 +3602,7 @@
       "source": "Adzuna",
       "datePosted": "2026-09-12T03:49:12Z",
       "dateFound": "2026-09-12T13:49:00.946Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Stryker",
@@ -3568,11 +3668,11 @@
       "company": "Cardinal Health",
       "title": "Finance Internship (Summer 2027)",
       "location": "Dublin, Franklin County",
-      "url": "https://www.adzuna.com/land/ad/5861850537?se=ZMW11i_-8RGyMagwGNGV9w&utm_medium=api&utm_source=3411d734&v=4E6E3BE83E22A5C40EEDD275FE55D02BEF2665E5",
+      "url": "https://www.adzuna.com/land/ad/5861850537?se=0NQlBPj-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3411d734&v=4E6E3BE83E22A5C40EEDD275FE55D02BEF2665E5",
       "source": "Adzuna",
       "datePosted": "2026-08-29T23:02:14Z",
       "dateFound": "2026-08-30T15:08:05.370Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Cardinal Health",
@@ -3582,7 +3682,7 @@
       "source": "Adzuna",
       "datePosted": "2026-08-30T05:10:10Z",
       "dateFound": "2026-08-30T15:08:05.370Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "IMC Trading",
@@ -3602,7 +3702,7 @@
       "source": "Adzuna",
       "datePosted": "2026-08-28T02:06:05Z",
       "dateFound": "2026-08-28T21:17:22.766Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Jefferies",
@@ -3632,7 +3732,7 @@
       "source": "Adzuna",
       "datePosted": "2026-08-28T03:28:13Z",
       "dateFound": "2026-08-28T21:17:22.766Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "DTCC",
@@ -3652,7 +3752,7 @@
       "source": "Adzuna",
       "datePosted": "2026-08-25T06:48:35Z",
       "dateFound": "2026-08-26T11:21:48.071Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Piper Sandler",
@@ -3662,7 +3762,7 @@
       "source": "Adzuna",
       "datePosted": "2026-08-25T01:31:48Z",
       "dateFound": "2026-08-25T11:20:20.771Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Piper Sandler",
@@ -3672,7 +3772,7 @@
       "source": "Adzuna",
       "datePosted": "2026-08-25T05:55:20Z",
       "dateFound": "2026-08-25T11:20:20.771Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Piper Sandler",
@@ -3682,7 +3782,7 @@
       "source": "Adzuna",
       "datePosted": "2026-08-25T07:07:00Z",
       "dateFound": "2026-08-25T11:20:20.771Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Jefferies",
@@ -3698,51 +3798,51 @@
       "company": "Wells Fargo",
       "title": "2027 Investment Banking Summer Associate Program - Early Careers",
       "location": "Washington, D.C., US",
-      "url": "https://www.adzuna.com/land/ad/5847758843?se=kEL-1S_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=960EE888D255853DDBAA0309AA6C6A387BE7DB98",
+      "url": "https://www.adzuna.com/land/ad/5847758843?se=JszOA_j-8RGZx7AhyvIdYA&utm_medium=api&utm_source=3411d734&v=960EE888D255853DDBAA0309AA6C6A387BE7DB98",
       "source": "Adzuna",
       "datePosted": "2026-08-18T23:25:40Z",
       "dateFound": "2026-08-19T11:18:21.030Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Wells Fargo",
       "title": "2027 Investment Banking Summer Associate Program - Early Careers",
       "location": "Charlotte, Mecklenburg County",
-      "url": "https://www.adzuna.com/land/ad/5847749897?se=kEL-1S_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=202050D7D6CC2224102338983E77277938F8512F",
+      "url": "https://www.adzuna.com/land/ad/5847749897?se=JszOA_j-8RGZx7AhyvIdYA&utm_medium=api&utm_source=3411d734&v=202050D7D6CC2224102338983E77277938F8512F",
       "source": "Adzuna",
       "datePosted": "2026-08-18T22:56:04Z",
       "dateFound": "2026-08-19T11:18:21.030Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Wells Fargo",
       "title": "2027 Investment Banking Summer Associate Program - Early Careers",
       "location": "Grand Central, Manhattan",
-      "url": "https://www.adzuna.com/land/ad/5847736480?se=kEL-1S_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=1D46D9547CCE74EFE3CFDFC95116DE43D519D52D",
+      "url": "https://www.adzuna.com/land/ad/5847736480?se=JszOA_j-8RGZx7AhyvIdYA&utm_medium=api&utm_source=3411d734&v=1D46D9547CCE74EFE3CFDFC95116DE43D519D52D",
       "source": "Adzuna",
       "datePosted": "2026-08-18T22:52:30Z",
       "dateFound": "2026-08-19T11:18:21.030Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Wells Fargo",
       "title": "2027 Investment Banking Summer Associate Program (CA) - Early Careers",
       "location": "Pico Heights, Los Angeles County",
-      "url": "https://www.adzuna.com/land/ad/5847461058?se=kEL-1S_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=B45656731D043B75CE377488E271280416326F3D",
+      "url": "https://www.adzuna.com/land/ad/5847461058?se=JszOA_j-8RGZx7AhyvIdYA&utm_medium=api&utm_source=3411d734&v=B45656731D043B75CE377488E271280416326F3D",
       "source": "Adzuna",
       "datePosted": "2026-08-18T19:34:36Z",
       "dateFound": "2026-08-19T11:18:21.030Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Wells Fargo",
       "title": "2027 Investment Banking Summer Associate Program (CA) - Early Careers",
       "location": "SoMa, San Francisco",
-      "url": "https://www.adzuna.com/land/ad/5847461046?se=kEL-1S_-8RGwR-gctU1baw&utm_medium=api&utm_source=3411d734&v=B92E510622F38B86A951D65EC0A53470BB23EB51",
+      "url": "https://www.adzuna.com/land/ad/5847461046?se=JszOA_j-8RGZx7AhyvIdYA&utm_medium=api&utm_source=3411d734&v=B92E510622F38B86A951D65EC0A53470BB23EB51",
       "source": "Adzuna",
       "datePosted": "2026-08-18T19:34:36Z",
       "dateFound": "2026-08-19T11:18:21.030Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Wells Fargo",
@@ -3752,7 +3852,7 @@
       "source": "Adzuna",
       "datePosted": "2026-08-18T21:50:08Z",
       "dateFound": "2026-08-19T11:18:21.030Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Wells Fargo Bank",
@@ -3762,7 +3862,7 @@
       "source": "Adzuna",
       "datePosted": "2026-08-19T04:20:05Z",
       "dateFound": "2026-08-19T11:18:21.030Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "DeciBio Consulting",
@@ -3772,7 +3872,7 @@
       "source": "Adzuna",
       "datePosted": "2026-08-18T03:32:40Z",
       "dateFound": "2026-08-18T11:18:32.354Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "The McLean Group",
@@ -3782,7 +3882,7 @@
       "source": "Adzuna",
       "datePosted": "2026-08-14T19:59:58Z",
       "dateFound": "2026-08-15T11:12:49.656Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "IMC Trading",
@@ -3812,7 +3912,7 @@
       "source": "Adzuna",
       "datePosted": "2026-08-11T16:47:43Z",
       "dateFound": "2026-08-12T11:40:57.248Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Waggoner Financial",
@@ -3832,7 +3932,7 @@
       "source": "Greenhouse",
       "datePosted": "2026-09-30T06:42:48-04:00",
       "dateFound": "2026-08-04T12:54:49.845Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Jefferies",
@@ -3872,7 +3972,7 @@
       "source": "Greenhouse",
       "datePosted": "2026-12-11T15:30:39-05:00",
       "dateFound": "2026-07-14T16:02:22.581Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "Akuna Capital",
@@ -3902,7 +4002,7 @@
       "source": "Greenhouse",
       "datePosted": "2026-12-15T02:58:24-05:00",
       "dateFound": "2026-07-01T18:19:47.025Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     },
     {
       "company": "IMC Trading",
@@ -3922,7 +4022,7 @@
       "source": "Greenhouse",
       "datePosted": "2026-08-18T18:28:47-04:00",
       "dateFound": "2026-06-15T14:26:19.355Z",
-      "lastSeen": "2026-12-22T17:48:11.302Z"
+      "lastSeen": "2026-12-23T17:41:05.827Z"
     }
   ]
 }
